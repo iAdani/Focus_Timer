@@ -23,8 +23,8 @@ Running the application locally is incredibly slim:
 
 1. **Clone & Install:**
    ```bash
-   git clone https://github.com/iAdani/focus-timer.git
-   cd focus-timer
+   git clone https://github.com/iAdani/Focus-Timer.git
+   cd Focus-Timer
    npm install
    ```
 
